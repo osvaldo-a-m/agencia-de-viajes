@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Descubre el mundo con nosotros. Agencia de viajes especializada en experiencias únicas y destinos inolvidables.">
+    <title>Wanderlust Travel Agency - Tu Próxima Aventura Comienza Aquí</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">
+                    <span class="logo-icon">✈</span>
+                    <span class="logo-text">Wanderlust</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Inicio</a></li>
+                    <li><a href="#destinations" class="nav-link">Destinos</a></li>
+                    <li><a href="#services" class="nav-link">Servicios</a></li>
+                    <li><a href="#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="#contact" class="nav-link btn-primary-nav">Contacto</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-title-small">Explora el Mundo</span>
+                    <span class="hero-title-large">Tu Próxima Aventura</span>
+                    <span class="hero-title-large gradient-text">Comienza Aquí</span>
+                </h1>
+                <p class="hero-subtitle">Descubre destinos únicos, experiencias inolvidables y viajes diseñados a tu
+                    medida</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Planea Tu Viaje</a>
+                    <a href="#destinations" class="btn btn-secondary">Ver Destinos</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Desliza hacia abajo</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Destinos Populares</h2>
+                <p class="section-subtitle">Explora los lugares más extraordinarios del mundo</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="destination-card" data-destination="paris">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&auto=format&fit=crop"
+                            alt="París">
+                        <div class="destination-overlay">
+                            <span class="destination-tag">Europa</span>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 class="destination-name">París</h3>
+                        <p class="destination-description">La ciudad del amor y la luz</p>
+                        <div class="destination-info">
+                            <span class="price">Desde $1,299</span>
+                            <span class="duration">7 días</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-card" data-destination="bali">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&auto=format&fit=crop"
+                            alt="Bali">
+                        <div class="destination-overlay">
+                            <span class="destination-tag">Asia</span>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 class="destination-name">Bali</h3>
+                        <p class="destination-description">Paraíso tropical y cultura ancestral</p>
+                        <div class="destination-info">
+                            <span class="price">Desde $1,499</span>
+                            <span class="duration">10 días</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-card" data-destination="tokyo">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&auto=format&fit=crop"
+                            alt="Tokio">
+                        <div class="destination-overlay">
+                            <span class="destination-tag">Asia</span>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 class="destination-name">Tokio</h3>
+                        <p class="destination-description">Tradición y tecnología en armonía</p>
+                        <div class="destination-info">
+                            <span class="price">Desde $1,899</span>
+                            <span class="duration">8 días</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-card" data-destination="santorini">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=800&auto=format&fit=crop"
+                            alt="Santorini">
+                        <div class="destination-overlay">
+                            <span class="destination-tag">Europa</span>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 class="destination-name">Santorini</h3>
+                        <p class="destination-description">Atardeceres mágicos del Egeo</p>
+                        <div class="destination-info">
+                            <span class="price">Desde $1,699</span>
+                            <span class="duration">6 días</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-subtitle">Todo lo que necesitas para tu viaje perfecto</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3 class="service-title">Hoteles Premium</h3>
+                    <p class="service-description">Selección exclusiva de alojamientos de lujo y boutique hotels</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3 class="service-title">Vuelos Directos</h3>
+                    <p class="service-description">Las mejores tarifas en vuelos nacionales e internacionales</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🗺️</div>
+                    <h3 class="service-title">Tours Personalizados</h3>
+                    <p class="service-description">Experiencias únicas diseñadas según tus intereses</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎫</div>
+                    <h3 class="service-title">Paquetes All-Inclusive</h3>
+                    <p class="service-description">Viaja sin preocupaciones con nuestros paquetes completos</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3 class="service-title">Renta de Autos</h3>
+                    <p class="service-description">Explora a tu ritmo con vehículos de última generación</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3 class="service-title">Seguros de Viaje</h3>
+                    <p class="service-description">Protección completa para viajar con tranquilidad</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Por Qué Elegirnos</h2>
+                    <p class="about-description">Con más de 15 años de experiencia en el sector turístico, nos
+                        especializamos en crear experiencias de viaje únicas y memorables. Nuestro equipo de expertos
+                        está dedicado a hacer realidad el viaje de tus sueños.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-number">15+</div>
+                            <p class="feature-label">Años de Experiencia</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">10K+</div>
+                            <p class="feature-label">Clientes Satisfechos</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">50+</div>
+                            <p class="feature-label">Destinos Disponibles</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&auto=format&fit=crop"
+                        alt="Viajeros felices">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Planea Tu Próximo Viaje</h2>
+                <p class="section-subtitle">Completa el formulario y nos pondremos en contacto contigo</p>
+            </div>
+            <div class="contact-wrapper">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Nombre *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Apellido *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="destination">Destino de Interés</label>
+                            <select id="destination" name="destination">
+                                <option value="">Selecciona un destino</option>
+                                <option value="paris">París</option>
+                                <option value="bali">Bali</option>
+                                <option value="tokyo">Tokio</option>
+                                <option value="santorini">Santorini</option>
+                                <option value="dubai">Dubai</option>
+                                <option value="new-york">Nueva York</option>
+                                <option value="other">Otro destino</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="travelDate">Fecha Estimada de Viaje</label>
+                            <input type="date" id="travelDate" name="travelDate">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="travelers">Número de Viajeros</label>
+                            <input type="number" id="travelers" name="travelers" min="1" value="1">
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Presupuesto Aproximado (USD)</label>
+                            <select id="budget" name="budget">
+                                <option value="">Selecciona un rango</option>
+                                <option value="1000-3000">$1,000 - $3,000</option>
+                                <option value="3000-5000">$3,000 - $5,000</option>
+                                <option value="5000-10000">$5,000 - $10,000</option>
+                                <option value="10000+">$10,000+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Cuéntanos sobre tu viaje ideal</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Describe tus preferencias, intereses especiales o cualquier otra información que nos ayude a planear tu viaje perfecto..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <span>Deseo recibir ofertas especiales y novedades por email</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Enviar Solicitud</button>
+
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <h3>Email</h3>
+                        <p>info@wanderlust.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <h3>Teléfono</h3>
+                        <p>+52 123 456 7890</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⏰</div>
+                        <h3>Horario</h3>
+                        <p>Lun - Vie: 9:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">
+                        <span class="logo-icon">✈</span>
+                        Wanderlust
+                    </h3>
+                    <p class="footer-description">Tu agencia de confianza para explorar el mundo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#destinations">Destinos</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Destinos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Europa</a></li>
+                        <li><a href="#">Asia</a></li>
+                        <li><a href="#">América</a></li>
+                        <li><a href="#">África</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Wanderlust Travel Agency. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
